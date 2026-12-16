@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+  text-align: center;
+}
+
+ul li {
+  color: grey;
+  position: relative;
+  z-index: 10;
+}
+
+ul li:hover .thumbnail {
+  width: 100vw;
+  height: 100vh;
+}
+
+ul li.projet-1:hover .thumbnail {
+  background-color: pink;
+  background-image: url("https://picsum.photos/seed/1/400");
+}
+ul li.projet-2:hover .thumbnail {
+  background-color: turquoise;
+  background-image: url("https://picsum.photos/seed/2/400");
+}
+
+.thumbnail {
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
